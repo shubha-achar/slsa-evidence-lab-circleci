@@ -50,7 +50,7 @@ jobs:
           command: |
             cd /tmp/out
             D=$(cut -d' ' -f1 artifact.txt.sha256)
-            cat > predicate.json <<EOF
+            cat > predicate.json \<<EOF
             {
               "buildDefinition": {
                 "buildType": "https://slsa-evidence-lab.invalid/circleci-customer/v1",
